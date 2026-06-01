@@ -1,0 +1,51 @@
+{
+  "brand": "TORQE AUTOMOTIVE",
+  "tagline": "Precisión · Potencia · Refinamiento",
+
+  "nav": {
+    "home": "Inicio",
+    "dealership": "Concesionario",
+    "services": "Servicios",
+    "gallery": "Galería",
+    "enquiry": "Consulta",
+    "login": "Iniciar sesión",
+    "register": "Registrarse"
+  },
+
+  "home": {
+    "aboutTitle": "SOBRE NOSOTROS",
+    "aboutDesc": "TORQE Automotive es un estudio premium de modificación de autos.",
+    "modificationsTitle": "MODIFICACIONES",
+    "protectionTitle": "PROTECCIÓN DEL VEHÍCULO",
+    "sellTitle": "VENDE TU AUTO",
+    "ctaTitle": "¿Comprar o vender un vehículo?"
+  },
+
+  "services": {
+    "performance": "Ajuste de rendimiento",
+    "exterior": "Personalización exterior",
+    "interior": "Lujo interior",
+    "suspension": "Suspensión y manejo",
+    "detailing": "Detalle y restauración",
+    "ppf": "Película protectora",
+    "ceramic": "Revestimiento cerámico",
+    "wash": "Lavado premium",
+    "dealership": "Concesionario de lujo"
+  },
+
+  "buttons": {
+    "enquire": "Consultar",
+    "sellCar": "Vender auto",
+    "estimate": "Calcular costo",
+    "back": "Atrás",
+    "submit": "Enviar"
+  },
+
+  "forms": {
+    "name": "Nombre",
+    "email": "Correo electrónico",
+    "phone": "Teléfono",
+    "service": "Servicio",
+    "message": "Mensaje"
+  }
+}

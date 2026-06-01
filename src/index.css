@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-dark text-neutral-200 font-luxury;
+}
+
+/* Smooth fade + lift */
+.fade-up {
+  opacity: 0;
+  transform: translateY(40px);
+  animation: fadeUp 1s ease forwards;
+}
+
+@keyframes fadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Premium glow hover */
+.gold-glow:hover {
+  box-shadow: 0 0 25px rgba(201,161,74,0.4);
+  transition: 0.4s ease;
+}
+
+.input {
+  background: black;
+  border: 1px solid #333;
+  padding: 12px;
+  color: white;
+}
+.input:focus {
+  outline: none;
+  border-color: gold;
+}
+.glow {
+  text-shadow: 0 0 20px rgba(212,175,55,0.7);
+}

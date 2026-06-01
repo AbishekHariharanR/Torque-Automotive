@@ -1,0 +1,51 @@
+{
+  "brand": "TORQE AUTOMOTIVE",
+  "tagline": "Précision · Puissance · Raffinement",
+
+  "nav": {
+    "home": "Accueil",
+    "dealership": "Concession",
+    "services": "Services",
+    "gallery": "Galerie",
+    "enquiry": "Demande",
+    "login": "Connexion",
+    "register": "Inscription"
+  },
+
+  "home": {
+    "aboutTitle": "À PROPOS",
+    "aboutDesc": "TORQE Automotive est un studio premium de modification automobile.",
+    "modificationsTitle": "NOS MODIFICATIONS",
+    "protectionTitle": "PROTECTION DU VÉHICULE",
+    "sellTitle": "VENDRE VOTRE VOITURE",
+    "ctaTitle": "Acheter ou vendre un véhicule ?"
+  },
+
+  "services": {
+    "performance": "Optimisation des performances",
+    "exterior": "Personnalisation extérieure",
+    "interior": "Luxe intérieur",
+    "suspension": "Suspension & tenue de route",
+    "detailing": "Détaillage & restauration",
+    "ppf": "Film de protection peinture",
+    "ceramic": "Revêtement céramique",
+    "wash": "Lavage premium",
+    "dealership": "Concession de luxe"
+  },
+
+  "buttons": {
+    "enquire": "Demander",
+    "sellCar": "Vendre une voiture",
+    "estimate": "Estimer le coût",
+    "back": "Retour",
+    "submit": "Envoyer"
+  },
+
+  "forms": {
+    "name": "Nom",
+    "email": "Email",
+    "phone": "Téléphone",
+    "service": "Service",
+    "message": "Message"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "brand": "TORQE AUTOMOTIVE",
+  "tagline": "Precision · Power · Refinement",
+
+  "nav": {
+    "home": "Home",
+    "dealership": "Dealership",
+    "services": "Services",
+    "gallery": "Gallery",
+    "enquiry": "Enquiry",
+    "login": "Login",
+    "register": "Register"
+  },
+
+  "home": {
+    "aboutTitle": "ABOUT US",
+    "aboutDesc": "TORQE Automotive is a premium car modification studio and luxury dealership. We specialize in performance upgrades, detailing, restoration, and curated high-end vehicles.",
+    "modificationsTitle": "MODIFICATIONS WE DO",
+    "protectionTitle": "VEHICLE PROTECTION & CARE",
+    "sellTitle": "SELL YOUR CAR WITH TORQE",
+    "ctaTitle": "CONSIDERING BUYING OR SELLING A VEHICLE?"
+  },
+
+  "services": {
+    "performance": "Performance Tuning",
+    "exterior": "Exterior Customization",
+    "interior": "Interior Luxury",
+    "suspension": "Suspension & Handling",
+    "detailing": "Detailing & Restoration",
+    "ppf": "Paint Protection Film",
+    "ceramic": "Ceramic Coating",
+    "wash": "Premium Car Wash",
+    "dealership": "Luxury Dealership"
+  },
+
+  "buttons": {
+    "enquire": "Enquire Now",
+    "sellCar": "Sell Your Car",
+    "estimate": "Estimate Cost",
+    "back": "Back",
+    "submit": "Submit"
+  },
+
+  "forms": {
+    "name": "Name",
+    "email": "Email",
+    "phone": "Phone Number",
+    "service": "Service",
+    "message": "Message"
+  }
+}

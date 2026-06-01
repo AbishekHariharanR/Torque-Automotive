@@ -1,0 +1,51 @@
+{
+  "brand": "TORQE AUTOMOBIL",
+  "tagline": "Präzision · Leistung · Eleganz",
+
+  "nav": {
+    "home": "Startseite",
+    "dealership": "Autohaus",
+    "services": "Dienstleistungen",
+    "gallery": "Galerie",
+    "enquiry": "Anfrage",
+    "login": "Anmelden",
+    "register": "Registrieren"
+  },
+
+  "home": {
+    "aboutTitle": "ÜBER UNS",
+    "aboutDesc": "TORQE ist ein Premium-Auto-Tuning- und Luxusautohaus.",
+    "modificationsTitle": "UNSERE MODIFIKATIONEN",
+    "protectionTitle": "FAHRZEUGSCHUTZ",
+    "sellTitle": "AUTO VERKAUFEN",
+    "ctaTitle": "KAUFEN ODER VERKAUFEN?"
+  },
+
+  "services": {
+    "performance": "Leistungssteigerung",
+    "exterior": "Exterieur Anpassung",
+    "interior": "Innenraum Luxus",
+    "suspension": "Fahrwerk & Handling",
+    "detailing": "Aufbereitung",
+    "ppf": "Lackschutzfolie",
+    "ceramic": "Keramikbeschichtung",
+    "wash": "Premium Autowäsche",
+    "dealership": "Luxus Autohaus"
+  },
+
+  "buttons": {
+    "enquire": "Anfragen",
+    "sellCar": "Auto verkaufen",
+    "estimate": "Kosten schätzen",
+    "back": "Zurück",
+    "submit": "Senden"
+  },
+
+  "forms": {
+    "name": "Name",
+    "email": "E-Mail",
+    "phone": "Telefonnummer",
+    "service": "Dienst",
+    "message": "Nachricht"
+  }
+}

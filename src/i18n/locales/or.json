@@ -1,0 +1,51 @@
+{
+  "brand": "TORQE AUTOMOTIVE",
+  "tagline": "ସଠିକତା · ଶକ୍ତି · ନୂତନତା",
+
+  "nav": {
+    "home": "ହୋମ",
+    "dealership": "ଡିଲର୍‌ଶିପ୍",
+    "services": "ସେବା",
+    "gallery": "ଗ୍ୟାଲେରୀ",
+    "enquiry": "ପଚାରା",
+    "login": "ଲଗଇନ",
+    "register": "ରେଜିଷ୍ଟର"
+  },
+
+  "home": {
+    "aboutTitle": "ଆମ ବିଷୟରେ",
+    "aboutDesc": "TORQE Automotive ହେଉଛି ପ୍ରିମିୟମ କାର ମଡିଫିକେସନ୍ ଷ୍ଟୁଡିଓ ଏବଂ ଲକ୍ସରୀ ଡିଲର୍‌ଶିପ୍।",
+    "modificationsTitle": "ଆମ ମଡିଫିକେସନ୍",
+    "protectionTitle": "ଯାନ ସୁରକ୍ଷା ଏବଂ ଯତ୍ନ",
+    "sellTitle": "TORQE ସହ ଆପଣଙ୍କ କାର ବିକ୍ରୟ କରନ୍ତୁ",
+    "ctaTitle": "ଆପଣ କାର କିଣିବା କିମ୍ବା ବିକ୍ରୟ କରିବାକୁ ଭାବୁଛନ୍ତି କି?"
+  },
+
+  "services": {
+    "performance": "ପରଫର୍ମାନ୍ସ ଟ୍ୟୁନିଂ",
+    "exterior": "ବାହ୍ୟ କଷ୍ଟମାଇଜେସନ୍",
+    "interior": "ଲକ୍ସରୀ ଇଣ୍ଟିରିଅର୍",
+    "suspension": "ସସ୍ପେନସନ୍ ଏବଂ ହ୍ୟାଣ୍ଡଲିଂ",
+    "detailing": "ଡିଟେଲିଂ ଏବଂ ପୁନଃସ୍ଥାପନ",
+    "ppf": "ପେଣ୍ଟ ପ୍ରୋଟେକ୍ସନ୍ ଫିଲ୍ମ",
+    "ceramic": "ସେରାମିକ୍ କୋଟିଂ",
+    "wash": "ପ୍ରିମିୟମ କାର ୱାସ୍",
+    "dealership": "ଲକ୍ସରୀ ଡିଲର୍‌ଶିପ୍"
+  },
+
+  "buttons": {
+    "enquire": "ଏବେ ପଚାରନ୍ତୁ",
+    "sellCar": "କାର ବିକ୍ରୟ କରନ୍ତୁ",
+    "estimate": "ଖର୍ଚ୍ଚ ଅନୁମାନ",
+    "back": "ପଛକୁ",
+    "submit": "ଦାଖଲ କରନ୍ତୁ"
+  },
+
+  "forms": {
+    "name": "ନାମ",
+    "email": "ଇମେଲ",
+    "phone": "ଫୋନ୍ ନମ୍ବର",
+    "service": "ସେବା",
+    "message": "ବାର୍ତ୍ତା"
+  }
+}

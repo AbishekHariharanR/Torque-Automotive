@@ -1,0 +1,51 @@
+{
+  "brand": "TORQE AUTOMOTIVE",
+  "tagline": "الدقة · القوة · الفخامة",
+
+  "nav": {
+    "home": "الرئيسية",
+    "dealership": "المعرض",
+    "services": "الخدمات",
+    "gallery": "المعرض",
+    "enquiry": "استفسار",
+    "login": "تسجيل الدخول",
+    "register": "إنشاء حساب"
+  },
+
+  "home": {
+    "aboutTitle": "معلومات عنا",
+    "aboutDesc": "TORQE Automotive هو استوديو فاخر لتعديل السيارات ومعرض سيارات فاخرة.",
+    "modificationsTitle": "التعديلات التي نقدمها",
+    "protectionTitle": "حماية وصيانة المركبة",
+    "sellTitle": "قم ببيع سيارتك مع TORQE",
+    "ctaTitle": "هل تفكر في شراء أو بيع مركبة؟"
+  },
+
+  "services": {
+    "performance": "تحسين الأداء",
+    "exterior": "تعديل خارجي",
+    "interior": "مقصورة فاخرة",
+    "suspension": "نظام التعليق والتحكم",
+    "detailing": "العناية والترميم",
+    "ppf": "فيلم حماية الطلاء",
+    "ceramic": "طلاء سيراميك",
+    "wash": "غسيل سيارات فاخر",
+    "dealership": "معرض سيارات فاخر"
+  },
+
+  "buttons": {
+    "enquire": "استفسر الآن",
+    "sellCar": "بيع السيارة",
+    "estimate": "تقدير التكلفة",
+    "back": "رجوع",
+    "submit": "إرسال"
+  },
+
+  "forms": {
+    "name": "الاسم",
+    "email": "البريد الإلكتروني",
+    "phone": "رقم الهاتف",
+    "service": "الخدمة",
+    "message": "الرسالة"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "brand": "TORQE AUTOMOTIVE",
+  "tagline": "درستگی · طاقت · نفاست",
+
+  "nav": {
+    "home": "ہوم",
+    "dealership": "ڈیلرشپ",
+    "services": "سروسز",
+    "gallery": "گیلری",
+    "enquiry": "استفسار",
+    "login": "لاگ ان",
+    "register": "رجسٹر"
+  },
+
+  "home": {
+    "aboutTitle": "ہمارے بارے میں",
+    "aboutDesc": "TORQE Automotive ایک پریمیم کار موڈیفکیشن اسٹوڈیو اور لگژری ڈیلرشپ ہے۔",
+    "modificationsTitle": "ہماری موڈیفیکیشنز",
+    "protectionTitle": "گاڑی کی حفاظت اور دیکھ بھال",
+    "sellTitle": "TORQE کے ساتھ اپنی گاڑی فروخت کریں",
+    "ctaTitle": "کیا آپ گاڑی خریدنا یا بیچنا چاہتے ہیں؟"
+  },
+
+  "services": {
+    "performance": "پرفارمنس ٹیوننگ",
+    "exterior": "بیرونی موڈیفیکیشن",
+    "interior": "لگژری انٹیریئر",
+    "suspension": "سسپنشن اور ہینڈلنگ",
+    "detailing": "ڈیٹیلنگ اور بحالی",
+    "ppf": "پینٹ پروٹیکشن فلم",
+    "ceramic": "سیرامک کوٹنگ",
+    "wash": "پریمیم کار واش",
+    "dealership": "لگژری ڈیلرشپ"
+  },
+
+  "buttons": {
+    "enquire": "استفسار کریں",
+    "sellCar": "گاڑی بیچیں",
+    "estimate": "لاگت کا اندازہ",
+    "back": "واپس",
+    "submit": "جمع کریں"
+  },
+
+  "forms": {
+    "name": "نام",
+    "email": "ای میل",
+    "phone": "فون نمبر",
+    "service": "سروس",
+    "message": "پیغام"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "brand": "TORQE AUTOMOTIVE",
+  "tagline": "अचूकता · शक्ती · वैभव",
+
+  "nav": {
+    "home": "मुखेल पान",
+    "dealership": "डिलरशिप",
+    "services": "सेवा",
+    "gallery": "गॅलरी",
+    "enquiry": "विचारपूस",
+    "login": "लॉगिन",
+    "register": "नोंदणी"
+  },
+
+  "home": {
+    "aboutTitle": "आमच्याबद्दल",
+    "aboutDesc": "TORQE Automotive हें प्रीमियम कार मॉडिफिकेशन स्टुडिओ आनी लक्झरी डिलरशिप आसा.",
+    "modificationsTitle": "आमची मॉडिफिकेशन्स",
+    "protectionTitle": "वाहन संरक्षण आनी काळजी",
+    "sellTitle": "TORQE कडेन तुमची कार विक्री करात",
+    "ctaTitle": "तुमी वाहन खरेदी वा विक्री करपाचो विचार करता?"
+  },
+
+  "services": {
+    "performance": "परफॉर्मन्स ट्युनिंग",
+    "exterior": "बाह्य कस्टमायझेशन",
+    "interior": "लक्झरी इंटीरियर",
+    "suspension": "सस्पेन्शन आनी हँडलिंग",
+    "detailing": "डिटेलिंग आनी रिस्टोरेशन",
+    "ppf": "पेंट प्रोटेक्शन फिल्म",
+    "ceramic": "सिरॅमिक कोटिंग",
+    "wash": "प्रीमियम कार वॉश",
+    "dealership": "लक्झरी डिलरशिप"
+  },
+
+  "buttons": {
+    "enquire": "आतां विचारपूस करात",
+    "sellCar": "कार विक्री करात",
+    "estimate": "खर्च अंदाज",
+    "back": "फाटी",
+    "submit": "सबमिट"
+  },
+
+  "forms": {
+    "name": "नाव",
+    "email": "ईमेल",
+    "phone": "फोन नंबर",
+    "service": "सेवा",
+    "message": "संदेश"
+  }
+}

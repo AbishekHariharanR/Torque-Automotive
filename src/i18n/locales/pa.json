@@ -1,0 +1,51 @@
+{
+  "brand": "TORQE AUTOMOTIVE",
+  "tagline": "ਸੁਚੱਜਾਪਣ · ਤਾਕਤ · ਨਿਖਾਰ",
+
+  "nav": {
+    "home": "ਹੋਮ",
+    "dealership": "ਡਿਲਰਸ਼ਿਪ",
+    "services": "ਸੇਵਾਵਾਂ",
+    "gallery": "ਗੈਲਰੀ",
+    "enquiry": "ਪੁੱਛਗਿੱਛ",
+    "login": "ਲੌਗਇਨ",
+    "register": "ਰਜਿਸਟਰ"
+  },
+
+  "home": {
+    "aboutTitle": "ਸਾਡੇ ਬਾਰੇ",
+    "aboutDesc": "TORQE Automotive ਇੱਕ ਪ੍ਰੀਮੀਅਮ ਕਾਰ ਮੋਡੀਫਿਕੇਸ਼ਨ ਸਟੂਡੀਓ ਅਤੇ ਲਗਜ਼ਰੀ ਡਿਲਰਸ਼ਿਪ ਹੈ।",
+    "modificationsTitle": "ਸਾਡੀਆਂ ਮੋਡੀਫਿਕੇਸ਼ਨਜ਼",
+    "protectionTitle": "ਵਾਹਨ ਸੁਰੱਖਿਆ ਅਤੇ ਦੇਖਭਾਲ",
+    "sellTitle": "TORQE ਨਾਲ ਆਪਣੀ ਕਾਰ ਵੇਚੋ",
+    "ctaTitle": "ਕੀ ਤੁਸੀਂ ਵਾਹਨ ਖਰੀਦਣ ਜਾਂ ਵੇਚਣ ਬਾਰੇ ਸੋਚ ਰਹੇ ਹੋ?"
+  },
+
+  "services": {
+    "performance": "ਪਰਫਾਰਮੈਂਸ ਟਿਊਨਿੰਗ",
+    "exterior": "ਬਾਹਰੀ ਕਸਟਮਾਈਜ਼ੇਸ਼ਨ",
+    "interior": "ਲਗਜ਼ਰੀ ਇੰਟੀਰੀਅਰ",
+    "suspension": "ਸਸਪੈਂਸ਼ਨ ਅਤੇ ਹੈਂਡਲਿੰਗ",
+    "detailing": "ਡੀਟੇਲਿੰਗ ਅਤੇ ਰੀਸਟੋਰੇਸ਼ਨ",
+    "ppf": "ਪੇਂਟ ਪ੍ਰੋਟੈਕਸ਼ਨ ਫਿਲਮ",
+    "ceramic": "ਸਿਰੈਮਿਕ ਕੋਟਿੰਗ",
+    "wash": "ਪ੍ਰੀਮੀਅਮ ਕਾਰ ਵਾਸ਼",
+    "dealership": "ਲਗਜ਼ਰੀ ਡਿਲਰਸ਼ਿਪ"
+  },
+
+  "buttons": {
+    "enquire": "ਹੁਣ ਪੁੱਛੋ",
+    "sellCar": "ਕਾਰ ਵੇਚੋ",
+    "estimate": "ਖਰਚਾ ਅੰਦਾਜ਼ਾ",
+    "back": "ਵਾਪਸ",
+    "submit": "ਜਮ੍ਹਾਂ ਕਰੋ"
+  },
+
+  "forms": {
+    "name": "ਨਾਂ",
+    "email": "ਈਮੇਲ",
+    "phone": "ਫੋਨ ਨੰਬਰ",
+    "service": "ਸੇਵਾ",
+    "message": "ਸੁਨੇਹਾ"
+  }
+}

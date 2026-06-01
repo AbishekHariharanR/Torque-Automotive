@@ -1,0 +1,51 @@
+{
+  "brand": "TORQE AUTOMOTIVE",
+  "tagline": "अचूकता · शक्ती · परिपूर्णता",
+
+  "nav": {
+    "home": "मुख्यपृष्ठ",
+    "dealership": "डीलरशिप",
+    "services": "सेवा",
+    "gallery": "गॅलरी",
+    "enquiry": "चौकशी",
+    "login": "लॉगिन",
+    "register": "नोंदणी"
+  },
+
+  "home": {
+    "aboutTitle": "आमच्याबद्दल",
+    "aboutDesc": "TORQE Automotive ही प्रीमियम कार मॉडिफिकेशन स्टुडिओ आणि लक्झरी डीलरशिप आहे.",
+    "modificationsTitle": "आमच्या मॉडिफिकेशन्स",
+    "protectionTitle": "वाहन संरक्षण आणि देखभाल",
+    "sellTitle": "TORQE सोबत तुमची कार विक्री करा",
+    "ctaTitle": "तुम्ही वाहन खरेदी किंवा विक्री करण्याचा विचार करत आहात का?"
+  },
+
+  "services": {
+    "performance": "परफॉर्मन्स ट्यूनिंग",
+    "exterior": "बाह्य सानुकूलन",
+    "interior": "लक्झरी इंटीरियर",
+    "suspension": "सस्पेन्शन आणि हँडलिंग",
+    "detailing": "डिटेलिंग आणि पुनर्संचयित",
+    "ppf": "पेंट प्रोटेक्शन फिल्म",
+    "ceramic": "सिरॅमिक कोटिंग",
+    "wash": "प्रीमियम कार वॉश",
+    "dealership": "लक्झरी डीलरशिप"
+  },
+
+  "buttons": {
+    "enquire": "आता चौकशी करा",
+    "sellCar": "कार विक्री करा",
+    "estimate": "खर्च अंदाज",
+    "back": "मागे",
+    "submit": "सबमिट"
+  },
+
+  "forms": {
+    "name": "नाव",
+    "email": "ईमेल",
+    "phone": "फोन नंबर",
+    "service": "सेवा",
+    "message": "संदेश"
+  }
+}

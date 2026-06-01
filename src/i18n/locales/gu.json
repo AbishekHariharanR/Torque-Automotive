@@ -1,0 +1,51 @@
+{
+  "brand": "TORQE AUTOMOTIVE",
+  "tagline": "ચોકસાઈ · શક્તિ · વૈભવ",
+
+  "nav": {
+    "home": "હોમ",
+    "dealership": "ડિલરશિપ",
+    "services": "સેવાઓ",
+    "gallery": "ગેલેરી",
+    "enquiry": "પૂછપરછ",
+    "login": "લોગિન",
+    "register": "રજિસ્ટર"
+  },
+
+  "home": {
+    "aboutTitle": "અમારા વિશે",
+    "aboutDesc": "TORQE Automotive એક પ્રીમિયમ કાર મોડિફિકેશન સ્ટુડિયો અને લક્ઝરી ડિલરશિપ છે.",
+    "modificationsTitle": "અમારી મોડિફિકેશન્સ",
+    "protectionTitle": "વાહન સુરક્ષા અને કાળજી",
+    "sellTitle": "TORQE સાથે તમારી કાર વેચો",
+    "ctaTitle": "શું તમે વાહન ખરીદવા કે વેચવા ઈચ્છો છો?"
+  },
+
+  "services": {
+    "performance": "પરફોર્મન્સ ટ્યુનિંગ",
+    "exterior": "બાહ્ય કસ્ટમાઇઝેશન",
+    "interior": "લક્ઝરી ઇન્ટિરિયર",
+    "suspension": "સસ્પેન્શન અને હેન્ડલિંગ",
+    "detailing": "ડિટેલિંગ અને રિસ્ટોરેશન",
+    "ppf": "પેઇન્ટ પ્રોટેક્શન ફિલ્મ",
+    "ceramic": "સિરામિક કોટિંગ",
+    "wash": "પ્રીમિયમ કાર વોશ",
+    "dealership": "લક્ઝરી ડિલરશિપ"
+  },
+
+  "buttons": {
+    "enquire": "હવે પૂછપરછ કરો",
+    "sellCar": "કાર વેચો",
+    "estimate": "ખર્ચ અંદાજો",
+    "back": "પાછા",
+    "submit": "સબમિટ"
+  },
+
+  "forms": {
+    "name": "નામ",
+    "email": "ઈમેલ",
+    "phone": "ફોન નંબર",
+    "service": "સેવા",
+    "message": "સંદેશ"
+  }
+}
