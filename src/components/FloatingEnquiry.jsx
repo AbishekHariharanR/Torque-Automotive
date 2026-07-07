@@ -67,7 +67,7 @@ export default function FloatingEnquiry() {
 
       {/* WHATSAPP BUTTON */}
       <motion.a
-        href="https://wa.me/919876543210?text=Hello%20TORQE%20Automotive,%20I%20am%20interested%20in%20your%20services.%20Please%20contact%20me."
+        href="https://wa.me/919629244466?text=Hello%20TORQE%20Automotive,%20I%20am%20interested%20in%20your%20services.%20Please%20contact%20me."
         target="_blank"
         rel="noopener noreferrer"
         whileHover={{ scale: 1.15 }}
